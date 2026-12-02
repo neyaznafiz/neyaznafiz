@@ -38,7 +38,7 @@ It would be a pleasure for me to work with people who take challenges and want t
 <div align="left" style="margin-top: -24px;">
   
   ##
-  ### ⚙️ PUBLISHED PACKAGES ⇘ 
+  ### ⚙️ OPENSOURCE & PACKAGES ⇘ 
   
    **_<a href="https://bitlaablazyload.web.app/" target="_blank">@bitlaab/lazyload</a>_**. A lightweight JavaScript utility package built on top of the IntersectionObserver API to lazily load images, videos, and execute functions, only when the target element enters the viewport.
    
